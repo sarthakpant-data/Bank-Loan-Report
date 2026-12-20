@@ -6,7 +6,7 @@ An interactive Bank Loan Analysis Dashboard developed using Microsoft Excel to m
 ## Dashboard Preview
 
 ### 1. Summary Dashboard
-![Summary Dashboard](Images/Summary_Dashboard.png)
+![Summary Dashboard](Images/Summary_Dashboard.PNG)
 
 - Total Loan Applications, Funded Amount and Amount Received.
 - Average Interest Rate and Debt-to-Income Ratio (DTI).
@@ -15,7 +15,7 @@ An interactive Bank Loan Analysis Dashboard developed using Microsoft Excel to m
 - Loan status performance breakdown.
 
 ### 2. Overview Dashboard
-![Overview Dashboard](Images/Overview_Dashboard.png)
+![Overview Dashboard](Images/Overview_Dashboard.PNG)
 
 - Monthly lending trends.
 - State-wise loan distribution.
